@@ -6,7 +6,7 @@
 > findings.
 
 EAGLE EYE is a computer-vision/OCR prototype concept for electrical
-cabinet inspection. It is designed to **assist** an inspector, not to
+cabinet inspection. It is designed to **assist** an inspector, not t
 certify wiring safety or replace an electrical engineer.
 
 ## Real cabinet photo
