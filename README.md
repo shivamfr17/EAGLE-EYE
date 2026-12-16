@@ -14,7 +14,7 @@ certify wiring safety or replace an electrical engineer.
 The following photo was supplied for the EAGLE EYE presentation. It
 shows the kind of cabinet image the system is intended to process. The
 photo is an example input; it is **not** evidence that every label in
-this image has already been detected correctly by the software.
+this image has already been detected correctly by the s
 
 ![Electrical cabinet with labelled wires and terminal
 blocks](assets/electrical_cabinet_reference.png)
