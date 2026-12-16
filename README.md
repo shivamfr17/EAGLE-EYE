@@ -24,7 +24,7 @@ A copy of the unmodified supplied image is also included at
 
 ------------------------------------------------------------------------
 
-## 1. The problem EAGLE EYE addresses
+## 1. The problem EAGLE 
 
 During a manual inspection, a technician may need to:
 
@@ -37,7 +37,7 @@ During a manual inspection, a technician may need to:
 This can be repetitive, and labels can be blurred, reflective, angled,
 or partly hidden. EAGLE EYE aims to make the review more consistent by
 turning image observations into structured data that can be compared
-with approved references.
+with approved 
 
 ## 2. How the mechanism works
 
